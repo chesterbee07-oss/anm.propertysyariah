@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detail Proyek | Amanah Nuju Mulia Property</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        opacity: 1;
+        transition: opacity 0.2s ease-out;
+      }
+      body.fade-out {
+        opacity: 0;
+      }
+    </style>
+  </head>
+
+  <body class="text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white/80 backdrop-blur shadow-sm fixed w-full z-50">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <div class="flex items-center gap-3">
+          <img
+            src="assets/images/logo.png"
+            alt="Amanah Nuju Mulia Property"
+            class="h-20 w-auto"
+          />
+          <h1 class="font-bold text-lg text-green-700 leading-tight">
+            Amanah Nuju Mulia Property
+          </h1>
+        </div>
+        <div class="hidden md:flex gap-8 font-medium">
+          <a href="index.html" class="hover:text-green-700">Home</a>
+          <a href="about.html" class="hover:text-green-700">Tentang</a>
+          <a href="projects.html" class="hover:text-green-700">Proyek</a>
+          <a href="contact.html" class="hover:text-green-700">Kontak</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Proyek -->
+    <section
+      class="pt-32 pb-24 bg-gradient-to-br from-green-800 to-green-600 text-white"
+    >
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Scandinavian</h2>
+        <p class="text-lg text-white/90 max-w-3xl">
+          Hunian modern dengan konsep nyaman, aman, dan bernilai investasi
+          tinggi
+        </p>
+      </div>
+    </section>
+
+    <!-- Detail Proyek -->
+    <section class="py-24">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+        <!-- Galeri Slider -->
+        <div class="space-y-6">
+          <div class="relative overflow-hidden rounded-3xl shadow">
+            <div
+              class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth"
+            >
+              <img
+                src="assets/images/Cover.jpg"
+                class="w-full flex-shrink-0 snap-center"
+              />
+              <img
+                src="assets/images/denah.jpg"
+                class="w-full flex-shrink-0 snap-center"
+              />
+            </div>
+          </div>
+          <p class="text-sm text-gray-500">Geser untuk melihat foto lainnya</p>
+        </div>
+
+        <!-- Info -->
+        <div>
+          <h3 class="text-3xl font-bold mb-6">Informasi Proyek</h3>
+          <p class="text-gray-600 mb-6">
+            <strong>Scandinavian Estate</strong> merupakan model perumahan yang
+            dirancang untuk memberikan kenyamanan maksimal dengan lingkungan
+            yang tertata rapi dan akses strategis ke berbagai fasilitas umum.
+          </p>
+
+          <div class="grid grid-cols-2 gap-6 mb-8">
+            <div>
+              <p class="font-semibold">Lokasi</p>
+              <p class="text-gray-600">Majalaya, Kab. Karawang</p>
+            </div>
+            <div>
+              <p class="font-semibold">Status</p>
+              <p class="text-gray-600">Ready Stock</p>
+            </div>
+            <div>
+              <p class="font-semibold">Tipe Rumah</p>
+              <p class="text-gray-600">36 / 45 / 60</p>
+            </div>
+            <div>
+              <p class="font-semibold">Harga Mulai</p>
+              <p class="text-gray-600">Rp 200 Jutaan</p>
+            </div>
+          </div>
+
+          <h4 class="text-xl font-semibold mb-4">Keunggulan Proyek</h4>
+          <ul class="list-disc list-inside text-gray-600 space-y-2 mb-8">
+            <li>Lokasi strategis dekat fasilitas umum</li>
+            <li>Legalitas aman (SHM & IMB)</li>
+            <li>Lingkungan nyaman dan aman</li>
+            <li>Akses jalan lebar</li>
+            <li>Bebas Banjir</li>
+          </ul>
+
+          <a
+            href="https://wa.me/6282114974321"
+            class="inline-block bg-green-700 text-white px-8 py-4 rounded-xl font-semibold hover:bg-green-800"
+          >
+            Hubungi Marketing
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lokasi Proyek -->
+
+    <!-- CTA -->
+    <section
+      class="bg-gradient-to-r from-green-700 to-green-600 text-white py-24 text-center"
+    >
+      <h3 class="text-4xl font-bold mb-6">Tertarik dengan Proyek Ini?</h3>
+      <p class="mb-8 text-lg">Jadwalkan survei lokasi bersama tim kami</p>
+      <a
+        href="https://wa.me/6282114974321"
+        class="bg-white text-green-700 px-10 py-4 rounded-xl font-semibold"
+      >
+        Konsultasi Sekarang
+      </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <p>© 2025 Amanah Nuju Mulia Property. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Transisi Halus -->
+    <script>
+      document.body.style.opacity = 0;
+
+      document.addEventListener("DOMContentLoaded", () => {
+        document.body.style.opacity = 1;
+      });
+
+      document.querySelectorAll("a").forEach((link) => {
+        const url = link.getAttribute("href");
+
+        if (!url || url.startsWith("#") || url.startsWith("http")) return;
+
+        link.addEventListener("click", function (e) {
+          const currentPage = window.location.pathname.split("/").pop();
+          const targetPage = url.split("/").pop();
+
+          if (currentPage === targetPage) {
+            e.preventDefault();
+            return;
+          }
+
+          e.preventDefault();
+          document.body.classList.add("fade-out");
+
+          setTimeout(() => {
+            window.location.href = url;
+          }, 200);
+        });
+      });
+    </script>
+  </body>
+</html>
